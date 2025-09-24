@@ -2,6 +2,10 @@ package edu.ma.westfield.christian.charles;
 
 import java.util.ArrayList;
 
+/**
+ * Demonstrates the functionality of each HorrorCharacter subclass by showcasing
+ * method overriding, polymorphism and implementation of interfacing
+ */
 public class HorrorCharacterApp
 {
     public static void main(String[] args)
