@@ -15,7 +15,8 @@ public class Vampire extends HorrorCharacter implements Transformable
     @Override
     public void transform()
     {
-        System.out.println(super.getName() + " transforms into a King Vampire!");
+        System.out.println(super.getName() + " transforms into a King Vampire and doubles it's health!");
+        super.setHealth(super.getHealth() * 2);
         transformed = true;
     }
 

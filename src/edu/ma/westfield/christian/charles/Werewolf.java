@@ -15,7 +15,8 @@ public class Werewolf extends HorrorCharacter implements Transformable
     @Override
     public void transform()
     {
-        System.out.println(super.getName() + " transforms into an Alpha Werewolf!");
+        System.out.println(super.getName() + " transforms into an Alpha Werewolf and doubles it's health!");
+        super.setHealth(super.getHealth() * 2);
         transformed = true;
     }
 
