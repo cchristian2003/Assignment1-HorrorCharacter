@@ -1,7 +1,9 @@
 package edu.ma.westfield.christian.charles;
 
-public class Vampire extends HorrorCharacter
+public class Vampire extends HorrorCharacter implements Transformable
 {
+    private boolean transformed = false;
+
     public Vampire(String name, int health)
     {
         super(name, health, new Vulnerability[]{
@@ -11,9 +13,19 @@ public class Vampire extends HorrorCharacter
     }
 
     @Override
+    public void transform()
+    {
+        System.out.println(super.getName() + " transforms into a King Vampire!");
+        transformed = true;
+    }
+
+    @Override
     public void attack()
     {
-        System.out.println(super.getName() + " bites your neck, draining your blood!!");
+        if(transformed)
+            System.out.println(super.getName() + " lunges at you, sucking every vessel in your body dry of blood!");
+        else
+            System.out.println(super.getName() + " bites your neck, draining your blood!!");
     }
 
     @Override
